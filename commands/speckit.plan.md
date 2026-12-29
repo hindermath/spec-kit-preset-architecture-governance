@@ -7,6 +7,19 @@ Before continuing, apply the Architecture Governance preset:
 - surface BSI C3A cloud autonomy work explicitly for cloud services and
   provider-dependent deployments
 
+## Dateien und Zuständigkeit / Files and ownership
+
+DE: Ordne in der Architekturplanung jedem Pfad eine Rolle zu. Unveränderliche Vorgänger
+erhalten Quelle, Prüfsumme und Verbraucher. Für gemeinsam gepflegte Dateien benenne einen
+Schreiber pro Zeitfenster, Leser, Sperre und Freigabepunkt. Trenne erzeugte Ausgaben von
+Quellen. Prüfe die Bindung vor Start und Übergabe. Abweichungen erfordern einen neuen
+abgestimmten Stand und eine Prüfung der abhängigen Komponenten.
+
+EN: Classify each path during architecture planning. Record source, digest and consumers for
+immutable predecessors. For shared files identify one writer per interval, readers, lock and
+release point. Distinguish generated outputs from sources. Verify bindings before start and
+handoff. Drift requires a newly agreed baseline and checks of dependent components.
+
 {CORE_TEMPLATE}
 
 Audit-ready evidence requirement:
