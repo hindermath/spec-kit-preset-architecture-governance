@@ -1,32 +1,34 @@
-# Architecture Governance Preset
+# Architecture Governance
 
 <!-- current-package: 0.6.7 -->
 
-Paketkennung: **v0.6.7**. [Vorbereitung und Veröffentlichungsgrenze](docs/release-0.6.7-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
+[Anleitung auf Deutsch](docs/user-guide.md) · [English overview](README.EN.md) · [English guide](docs/user-guide.EN.md)
 
-<span lang="en">Package identity: v0.6.7. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
+Beschreibe, wie die Teile eines Systems zusammenarbeiten und warum du sie so verbindest.
 
-[Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](docs/release-0.6.4-validation.md).
+<a id="preset-start"></a>
 
-Der unten verlinkte Basispaket-Nachweis bleibt historisch; dieses Paket nimmt die Quellenkorrekturen als neue Version auf.
+## Einstieg / Getting started
 
-<span lang="en">The linked base-package evidence remains historical; this package includes the source corrections as a new version.</span>
+**v0.6.7** · Spec Kit `>=0.8.0` · Priorität / Priority **20**
 
-**Leserpfad / Reader path:** [Deutsch: Einstieg, Begriffe und Fehlerhilfe](docs/user-guide.md) · [English: start, terms and troubleshooting](docs/user-guide.EN.md).
+1. Öffne den Hauptordner deines Spec-Kit-Projekts mit `.specify`. Prüfe den Pfad mit `Get-Location` in PowerShell 7 oder `pwd` in Bash.
+2. Prüfe mit `specify preset list`, was bereits installiert ist. Wenn das Preset aufgelistet ist, vergleiche die Ausgabe von `specify preset info architecture-governance` mit der [Paketbeschreibung](preset.yml).
+3. Fehlt das Preset, prüfe die Voraussetzungen und das freigegebene Archiv vor der [Installation](#preset-install). Ist es vorhanden, beginne mit dem [Beispiel](docs/user-guide.md#example).
 
-Historisches Basispaket **v0.6.4**. Der [Release-Stand](https://github.com/hindermath/spec-kit-preset-architecture-governance/releases) wird getrennt geprüft; ein Commit auf main ist noch keine Veröffentlichung oder Installation.
+[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-architecture-governance/releases/tag/v0.6.7) · [Versionshinweise v0.6.7](docs/release-0.6.7-validation.md) · [Früherer Nachweis v0.6.4](docs/release-0.6.4-validation.md)
 
-*Historical base package v0.6.4. The release page records actual publication separately; a main-branch commit is not publication or installation.*
+**English**
 
+Describe how parts of a system work together and why you connect them this way. Start in the project folder containing `.specify`. Check `specify preset list` before installing. [Follow the English instructions](README.EN.md) or [try the example](docs/user-guide.EN.md#example).
 
-Patch **0.6.4** liefert die verbesserte zweisprachige Einstiegs- und
-Kompositionsdokumentation. Verhalten und Berechtigungsgrenzen bleiben erhalten.
-[Release-Nachweis / Release record](docs/release-0.6.4-validation.md).
+## Technische Referenz / Technical reference
 
-*Patch 0.6.4 packages the improved bilingual getting-started and composition
-guide. Behavior and authority boundaries remain unchanged.*
+Versionsangaben zu früheren Änderungen gelten für den jeweils genannten Stand. Das Paket und die installierte Version können voneinander abweichen.
 
-Version: `0.6.5`
+Earlier changes apply to the versions named there. Your installation may differ from this package.
+
+Version: `0.6.7`
 Status: Veröffentlichung über die Release-Seite prüfen / verify publication on the release page
 Priority: `20`
 Requires: Spec-Kit `>=0.8.0` (uses the `wrap` and `append` composition
@@ -170,15 +172,13 @@ integrations, and operating model.*
 
 ## Installation / Installation
 
+<a id="preset-install"></a>
+
 ### Veröffentlichter Tag / Published Tag
 
-v0.6.2 bindet die einzeilige Installation an das exakte aktuelle Tag-ZIP.
-Architektur- und regulatorische Inhalte bleiben gegenueber v0.6.1 unveraendert.
-Historische Tags und Archive bleiben erhalten; Release und Integration sind
-getrennte Nachweise. Siehe [Patch-Nachweis](docs/release-0.6.2-validation.md).
-*v0.6.2 binds the one-line installation command to its exact tag archive.
-Architecture and regulatory contents are unchanged from v0.6.1. Historical
-tags and archives remain immutable; release and integration are separate.*
+Prüfe das veröffentlichte Archiv für v0.6.7 vor der Installation. Der [frühere Nachweis für v0.6.2](docs/release-0.6.2-validation.md) gilt nur für die damalige Version.
+
+Check the published archive for v0.6.7 before installing. The earlier record covers v0.6.2 only.
 
 ```bash
 specify preset add --from https://github.com/hindermath/spec-kit-preset-architecture-governance/archive/refs/tags/v0.6.7.zip --priority 20
@@ -193,6 +193,10 @@ specify preset info architecture-governance
 ```
 
 ### Empfohlene Kombination / Recommended Composition
+
+Diese Auswahl zeigt ein Beispiel. Prüfe die für dein Projekt festgelegten Presets.
+
+This is an example selection. Check the presets chosen for your project.
 
 | Priority | Preset |
 |---:|---|
