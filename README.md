@@ -1,6 +1,6 @@
 # Architecture Governance
 
-<!-- current-package: 0.6.7 -->
+<!-- current-package: 0.6.8 -->
 
 [Anleitung auf Deutsch](docs/user-guide.md) · [English overview](README.EN.md) · [English guide](docs/user-guide.EN.md)
 
@@ -10,13 +10,17 @@ Beschreibe, wie die Teile eines Systems zusammenarbeiten und warum du sie so ver
 
 ## Einstieg / Getting started
 
-**v0.6.7** · Spec Kit `>=0.8.0` · Priorität / Priority **20**
+**v0.6.8** · Spec Kit `>=0.8.0` · Priorität / Priority **20**
 
 1. Öffne den Hauptordner deines Spec-Kit-Projekts mit `.specify`. Prüfe den Pfad mit `Get-Location` in PowerShell 7 oder `pwd` in Bash.
 2. Prüfe mit `specify preset list`, was bereits installiert ist. Wenn das Preset aufgelistet ist, vergleiche die Ausgabe von `specify preset info architecture-governance` mit der [Paketbeschreibung](preset.yml).
 3. Fehlt das Preset, prüfe die Voraussetzungen und das freigegebene Archiv vor der [Installation](#preset-install). Ist es vorhanden, beginne mit dem [Beispiel](docs/user-guide.md#example).
 
-[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-architecture-governance/releases/tag/v0.6.7) · [Versionshinweise v0.6.7](docs/release-0.6.7-validation.md) · [Früherer Nachweis v0.6.4](docs/release-0.6.4-validation.md)
+[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-architecture-governance/releases) · [Versionshinweise v0.6.8](docs/release-0.6.8-validation.md) · [Früherer Nachweis v0.6.4](docs/release-0.6.4-validation.md)
+
+Installiere v0.6.8 erst, wenn die Version und ihr geprüftes Archiv auf der Release-Seite verfügbar sind.
+
+Install v0.6.8 only once the release page lists this version and its verified archive.
 
 **English**
 
@@ -28,7 +32,7 @@ Versionsangaben zu früheren Änderungen gelten für den jeweils genannten Stand
 
 Earlier changes apply to the versions named there. Your installation may differ from this package.
 
-Version: `0.6.7`
+Version: `0.6.8`
 Status: Veröffentlichung über die Release-Seite prüfen / verify publication on the release page
 Priority: `20`
 Requires: Spec-Kit `>=0.8.0` (uses the `wrap` and `append` composition
@@ -176,12 +180,12 @@ integrations, and operating model.*
 
 ### Veröffentlichter Tag / Published Tag
 
-Prüfe das veröffentlichte Archiv für v0.6.7 vor der Installation. Der [frühere Nachweis für v0.6.2](docs/release-0.6.2-validation.md) gilt nur für die damalige Version.
+Prüfe das veröffentlichte Archiv für v0.6.8 vor der Installation. Der [frühere Nachweis für v0.6.2](docs/release-0.6.2-validation.md) gilt nur für die damalige Version.
 
-Check the published archive for v0.6.7 before installing. The earlier record covers v0.6.2 only.
+Check the published archive for v0.6.8 before installing. The earlier record covers v0.6.2 only.
 
 ```bash
-specify preset add --from https://github.com/hindermath/spec-kit-preset-architecture-governance/archive/refs/tags/v0.6.7.zip --priority 20
+specify preset add --from https://github.com/hindermath/spec-kit-preset-architecture-governance/archive/refs/tags/v0.6.8.zip --priority 20
 specify preset info architecture-governance
 ```
 
