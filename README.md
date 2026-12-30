@@ -427,3 +427,19 @@ Security-Nachweis. EN: v0.6.1 clarifies existing architecture records without
 new template IDs, commands or schemas; Security owns applicability.
 
 [Quellenbindung, Grenzen und Pruefung / Sources, boundaries and checks](docs/regulatory-architecture-contract.md).
+
+## Einsatz und Feldtests / Practical use and field testing
+
+- **Praktischer Einsatz** — [TinyCalc][practice-1] und [Show-CommandTui400][practice-2] führen v0.6.6 als aktiviert.
+- **Feldtest** — [Szenario A][practice-field] (`Partial`) mit C# auf macOS 27.2, .NET SDK 11.0.100, `LocalImplementation`. Es gab lokale Architekturprüfungen für einzelne Features.
+- **Kontinuierliche Verbesserung** — Die Prüfanzahl allein lässt die Wirkung offen. Die nächste Prüfung sollte eine konkrete Architekturentscheidung belegen.
+- **Aussagegrenzen** — Die Register belegen die Installation. Szenario A nennt keine getestete Preset-Version. Die Einzelabnahme des Presets bleibt offen.
+
+- **Practical use** — [TinyCalc][practice-1] and [Show-CommandTui400][practice-2] list v0.6.6 as enabled.
+- **Field testing** — [Scenario A][practice-field] (`Partial`) with C# on macOS 27.2, .NET SDK 11.0.100, `LocalImplementation`. Local architecture reviews covered individual features.
+- **Continuous improvement** — Review counts leave the outcome unclear. The next check should document a specific architecture decision.
+- **Evidence boundaries** — The registries establish installation. Scenario A does not identify the tested preset version. Standalone preset acceptance remains open.
+
+[practice-1]: https://github.com/hindermath/TinyCalc/blob/ccdd4c7e485866bc1f71e9214739cac19cf354e2/.specify/presets/.registry
+[practice-2]: https://github.com/hindermath/Show-CommandTui400/blob/23ea9610ebe285dbbf437d86482b57db2714759b/.specify/presets/.registry
+[practice-field]: https://github.com/hindermath/home-baseline/blob/13e2a2aea8d8a602f99ba8fcbbebb72129aa4f6b/docs/runbooks/preset-e2e/evidence/scenario-a-mac-b-csharp.md#evidence-scoped-reviews
