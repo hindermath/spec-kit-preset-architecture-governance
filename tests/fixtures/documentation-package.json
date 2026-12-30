@@ -1,6 +1,6 @@
 {
   "id": "architecture-governance",
-  "version": "0.6.6",
+  "version": "0.6.7",
   "priority": 20,
   "readers": [
     "docs/user-guide.md",

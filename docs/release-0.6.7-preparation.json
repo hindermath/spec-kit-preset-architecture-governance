@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "presetId": "architecture-governance",
+  "packageVersion": "0.6.7",
+  "historicalPublicationVersion": "0.6.4",
+  "candidate_status": "Prepared",
+  "release_status": "NotEstablishedAtPreparation",
+  "sourceCommit": "c27b5c00c6be77e5d25f328412f0c36cbb4c8f33",
+  "previousReleaseVersion": "0.6.6",
+  "externalPublicationEvidence": "https://github.com/hindermath/spec-kit-preset-architecture-governance/releases/tag/v0.6.7",
+  "runtimeChanged": false,
+  "generatorSchemaChanged": false,
+  "changeKind": "WorkflowGuidance",
+  "authorizationReference": "Maintainer request for field review changes and publication of the reviewed preset versions.",
+  "preparedAt": "2026-12-29T15:06:10.201340+00:00"
+}

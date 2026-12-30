@@ -1,10 +1,10 @@
 # Architecture Governance – User guide
 
-<!-- current-package: 0.6.6 -->
+<!-- current-package: 0.6.7 -->
 
 [Deutsch](user-guide.md) · [English overview](../README.EN.md) · [Technical reference](../README.md)
 
-**v0.6.6** · [Release](https://github.com/hindermath/spec-kit-preset-architecture-governance/releases/tag/v0.6.6) · [Version notes v0.6.6](release-0.6.6-validation.md) · [Earlier record v0.6.4](release-0.6.4-validation.md)
+**v0.6.7** · [Release](https://github.com/hindermath/spec-kit-preset-architecture-governance/releases/tag/v0.6.7) · [Version notes v0.6.7](release-0.6.7-validation.md) · [Earlier record v0.6.4](release-0.6.4-validation.md)
 
 [Start](#start) · [Example](#example) · [Terms](#terms) · [Roles](#routing) · [Troubleshooting](#help) · [Sources](#references)
 
@@ -27,7 +27,7 @@ specify preset info architecture-governance
 specify preset resolve threat-model-template
 ~~~
 
-Expect `info` to show `architecture-governance` at v0.6.6. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
+Expect `info` to show `architecture-governance` at v0.6.7. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
 
 <a id="example"></a>
 
