@@ -1,13 +1,13 @@
 {
   "id": "architecture-governance",
-  "version": "0.6.7",
+  "version": "0.6.8",
   "priority": 20,
   "readers": [
     "docs/user-guide.md",
     "docs/user-guide.EN.md",
     "docs/documentation-closeout.md"
   ],
-  "sourceBaseCommit": "55106cb5e68294055f95d4fdc29a27720f04a74f",
+  "sourceBaseCommit": "2a073e0bdd743b07679f5990e150f5686610b597",
   "preserveHistoricalEvidence": true,
   "publicationEvidenceVersion": "0.6.4"
 }

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "presetId": "architecture-governance",
+  "packageVersion": "0.6.8",
+  "historicalPublicationVersion": "0.6.4",
+  "candidate_status": "Prepared",
+  "release_status": "NotEstablishedAtPreparation",
+  "sourceCommit": "2a073e0bdd743b07679f5990e150f5686610b597",
+  "previousReleaseVersion": "0.6.7",
+  "externalPublicationEvidence": "https://github.com/hindermath/spec-kit-preset-architecture-governance/releases/tag/v0.6.8",
+  "runtimeChanged": false,
+  "generatorSchemaChanged": false,
+  "changeKind": "DocumentationPatch",
+  "authorizationReference": "Maintainer request for coordinated patch PRs and MergeAndSync. Publication is separate.",
+  "preparedAt": "2026-12-30T18:13:01.925265+00:00",
+  "commandsChanged": false,
+  "authorizationScope": "MergeAndSync"
+}
